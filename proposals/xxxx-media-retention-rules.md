@@ -36,6 +36,8 @@ for.
 
 [MSC3911] or [MSC4396]
 
+Basing on last view time instead of upload time?
+
 TODO
 
 ## Security considerations
